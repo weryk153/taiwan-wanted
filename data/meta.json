@@ -1,0 +1,15 @@
+{
+  "fetchedAt": "2026-12-05T03:28:04.743Z",
+  "sources": {
+    "cib": {
+      "count": 101,
+      "stale": false,
+      "errors": 0
+    },
+    "mjib": {
+      "count": 321,
+      "stale": false,
+      "errors": 1
+    }
+  }
+}
